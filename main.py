@@ -2,7 +2,7 @@ from pyscript import display, document
 from js import window
 
 def candidate_checker(e):
-    club_members=["nathan bernaldez","max calata", "ethan deleon", "yujin kim", "antonio mago",  ]
+    club_members=["Elle Smith", "Noah Novak"]
     f_name = document.getElementById('first_name').value
     l_name = document.getElementById('last_name').value
     candidate = f_name + ' ' + l_name
